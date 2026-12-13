@@ -1,0 +1,215 @@
+:root {
+    --accent: #ff6b4a;
+    --ink: #17212b;
+    --muted: #64717e;
+    --surface: #f4f7f9;
+}
+
+body {
+    background-color: var(--surface);
+    color: var(--ink);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.65;
+}
+
+.site-header {
+    border-bottom: 1px solid #e7ecef;
+}
+
+.brand {
+    color: var(--ink);
+    font-size: 1.35rem;
+    font-weight: 750;
+    letter-spacing: -0.05em;
+}
+
+.brand:hover {
+    color: var(--ink);
+}
+
+.brand span {
+    color: var(--accent);
+}
+
+.navbar-nav .nav-link {
+    color: var(--muted);
+    font-weight: 600;
+    transition: color 160ms ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--accent);
+}
+
+.hero {
+    padding: 112px 0 120px;
+    background: linear-gradient(135deg, #17212b 0%, #243847 100%);
+    color: #ffffff;
+}
+
+.hero--compact {
+    padding: 72px 0 78px;
+}
+
+.hero .eyebrow {
+    color: #ffab96;
+}
+
+.eyebrow {
+    margin-bottom: 14px;
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    max-width: 800px;
+    margin-bottom: 20px;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.08;
+    letter-spacing: -0.055em;
+}
+
+.hero .lead {
+    max-width: 680px;
+    color: #d3dce2;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-bg: #ed5537;
+    --bs-btn-hover-border-color: #ed5537;
+    --bs-btn-active-bg: #d9472a;
+    --bs-btn-active-border-color: #d9472a;
+    --bs-btn-disabled-bg: var(--accent);
+    --bs-btn-disabled-border-color: var(--accent);
+    font-weight: 700;
+}
+
+.btn:focus-visible,
+.navbar a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.section-title {
+    margin-bottom: 12px;
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+.section-intro {
+    max-width: 680px;
+    color: var(--muted);
+}
+
+.site-card {
+    height: 100%;
+    border: 1px solid #e7ecef;
+    border-radius: 10px;
+    box-shadow: 0 0.25rem 1rem rgba(23, 33, 43, 0.04);
+    transition: box-shadow 160ms ease, transform 160ms ease;
+}
+
+.site-card:hover {
+    box-shadow: 0 0.75rem 1.75rem rgba(23, 33, 43, 0.09);
+    transform: translateY(-3px);
+}
+
+.site-card .card-title {
+    color: var(--ink);
+    font-weight: 700;
+}
+
+.site-card .card-text,
+.project-stack {
+    color: var(--muted);
+}
+
+.value-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #e7ecef;
+    color: var(--muted);
+}
+
+.value-item:last-child {
+    border-bottom: 0;
+}
+
+.project-mark {
+    display: flex;
+    min-height: 150px;
+    align-items: center;
+    justify-content: center;
+    color: var(--ink);
+    font-size: 2rem;
+    font-weight: 750;
+    letter-spacing: -0.05em;
+}
+
+.project-mark--shop {
+    background: linear-gradient(135deg, #f8e6d5, #e6c6a9);
+}
+
+.project-mark--app {
+    background: linear-gradient(135deg, #dce8f4, #b8cce0);
+}
+
+.project-mark--learn {
+    background: linear-gradient(135deg, #e5e3f5, #c9c4e8);
+}
+
+.contact-note {
+    padding: 20px;
+    border-left: 4px solid var(--accent);
+    background-color: #ffffff;
+}
+
+.contact-form {
+    padding: 28px;
+    border: 1px solid #e7ecef;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 0.25rem 1rem rgba(23, 33, 43, 0.04);
+}
+
+.form-label {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.25rem rgba(255, 107, 74, 0.2);
+}
+
+.site-footer {
+    padding: 24px 0;
+    background-color: var(--ink);
+    color: #d3dce2;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+@media (max-width: 767.98px) {
+    .hero {
+        padding: 82px 0 88px;
+    }
+
+    .hero--compact {
+        padding: 60px 0 66px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .contact-form {
+        padding: 22px;
+    }
+}
